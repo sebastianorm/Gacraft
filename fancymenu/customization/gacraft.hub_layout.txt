@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = gacraft.hub
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1795738939340
+  last_edited_time = 1795741946365
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:01e12637-ce3c-4d90-a10a-52a07ddf9415-1795736287090] = [groups:][instances:]
+  [loading_requirement_container_meta:4b079899-2ff5-4e15-90a5-7e2e83451a93-1795741858041] = [groups:][instances:]
 }
 
 menu_background {
@@ -2882,7 +2882,9 @@ element {
 
 element {
   button_element_executable_block_identifier = 40accb1d-1134-41b7-9ad2-85ee70634283-1795734155485
-  [executable_block:40accb1d-1134-41b7-9ad2-85ee70634283-1795734155485][type:generic] = [executables:]
+  [executable_action_instance:379889a0-4a72-4f9b-a380-14f7b8722286-1795741890140][action_type:download_file_to_game_dir] = https://raw.githubusercontent.com/sebastianorm/Gacraft/refs/heads/main/fancymenu/customization/gacraft.hub_layout.txt||/config/fancymenu/customization
+  [executable_action_instance:751be068-a5cf-42c9-bd6a-16b5e076e6cd-1795741941765][action_type:reloadmenu] = 
+  [executable_block:40accb1d-1134-41b7-9ad2-85ee70634283-1795734155485][type:generic] = [executables:379889a0-4a72-4f9b-a380-14f7b8722286-1795741890140;751be068-a5cf-42c9-bd6a-16b5e076e6cd-1795741941765;]
   iconnormal = [source:local]/config/fancymenu/assets/update_icon.png
   iconhovered = [source:local]/config/fancymenu/assets/update_icon.png
   underline_label_on_hover = false
