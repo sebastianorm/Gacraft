@@ -1,0 +1,44 @@
+type = user_variables
+
+variable {
+  name = saturation
+  value = false
+  reset_on_launch = false
+}
+
+variable {
+  name = news
+  value = Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut consectetur diam vel leo laoreet, vitae imperdiet quam condimentum. Morbi convallis odio ut sapien efficitur placerat. Morbi gravida nunc in eros posuere posuere. Sed mattis arcu orci, vitae vestibulum nibh posuere nec. Mauris felis enim, feugiat rutrum posuere sit amet, egestas eget leo. Morbi pretium magna a leo aliquet dapibus. Vivamus vitae gravida ligula. Donec lacinia turpis vel interdum consectetur. Pellentesque ornare sapien massa, blandit vulputate odio efficitur vitae.+*||<FM_NEWLINE>||*++*||<FM_NEWLINE>||*+Nunc mattis magna non dolor sollicitudin, et congue lacus faucibus. Sed et placerat leo, ac molestie augue. Sed eu purus non nunc tristique ultrices. Nulla consequat nisi sit amet neque finibus, vel gravida lacus commodo. Donec molestie lacus eu tortor rutrum faucibus. Mauris sodales a ante id facilisis. Duis sit amet feugiat mi. Proin vestibulum elementum arcu a suscipit. Mauris finibus dui sit amet nisi tempor efficitur. Praesent fringilla dolor eu ligula lacinia sollicitudin.+*||<FM_NEWLINE>||*++*||<FM_NEWLINE>||*+Donec eros justo, convallis sit amet tincidunt et, finibus non lectus. Phasellus tincidunt molestie est, maximus malesuada felis mattis a. In tincidunt lobortis massa. Aenean pharetra turpis quam. Donec maximus risus vel venenatis sollicitudin. In non tortor in elit malesuada fringilla. Aenean facilisis turpis tellus, eget volutpat ipsum convallis non. Vivamus sagittis pulvinar turpis sit amet rhoncus. In vitae rhoncus risus. Ut ullamcorper sapien at nunc sollicitudin, vel imperdiet sem dictum.+*||<FM_NEWLINE>||*++*||<FM_NEWLINE>||*+In ultrices hendrerit dolor, at tristique sapien auctor a. Aenean nec nisi facilisis, rhoncus turpis at, placerat sem. Cras et sagittis leo. Aliquam erat volutpat. Praesent ullamcorper, erat hendrerit rutrum faucibus, orci felis consectetur ex, a porta enim neque vitae velit. Aliquam dapibus pharetra quam, et ultrices lacus ullamcorper vitae. Nam eget iaculis sapien, id pellentesque nunc. In hac habitasse platea dictumst. Mauris elementum pretium lectus, et scelerisque lectus vestibulum vel. Nunc mattis purus eu accumsan ornare. Morbi venenatis lacus non justo rhoncus, pharetra auctor odio tempor. Proin tincidunt dictum nisl, a ultrices risus imperdiet vitae. Vivamus semper arcu vel faucibus facilisis. Donec mi ex, tempus at neque eu, vestibulum iaculis dui. Sed ut massa sed ante dignissim blandit.+*||<FM_NEWLINE>||*++*||<FM_NEWLINE>||*+Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus mollis ligula ligula. Aliquam eget risus eu elit vulputate commodo vel nec ipsum. Phasellus lectus erat, posuere ut dignissim vitae, auctor in lacus. Nam vestibulum quam sed purus rutrum ornare. Pellentesque tincidunt elementum tellus, at pretium nibh congue quis. Vivamus auctor arcu leo, quis ornare lorem imperdiet et. Nam sapien magna, congue non urna et, sodales lacinia nibh.
+  reset_on_launch = false
+}
+
+variable {
+  name = general_test
+  value = play.tulipsmp.net
+  reset_on_launch = false
+}
+
+variable {
+  name = main_event
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = Time
+  value = 4043
+  reset_on_launch = false
+}
+
+variable {
+  name = test_event
+  value = 
+  reset_on_launch = false
+}
+
+variable {
+  name = gacraft_role
+  value = 1
+  reset_on_launch = false
+}
+
