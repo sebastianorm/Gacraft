@@ -3,14 +3,14 @@ type = fancymenu_layout
 layout-meta {
   identifier = gacraft.hub
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1795741946365
+  last_edited_time = 1795765772259
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
   randomgroup = 1
   randomonlyfirsttime = false
   layout_index = 0
-  [loading_requirement_container_meta:4b079899-2ff5-4e15-90a5-7e2e83451a93-1795741858041] = [groups:][instances:]
+  [loading_requirement_container_meta:8fc1d9a3-50fc-4fea-a323-e8e948692478-1795765692511] = [groups:][instances:]
 }
 
 menu_background {
@@ -2891,6 +2891,7 @@ element {
   transparent_background = false
   restartbackgroundanimations = true
   nine_slice_custom_background = false
+  description = Update client
   label = 
   navigatable = true
   widget_active_state_requirement_container_identifier = 5ced2084-bba2-4471-bc89-dfea2fa2e154-1795734155485
@@ -2913,7 +2914,7 @@ element {
   fade_out = no_fading
   auto_sizing = false
   auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1012
+  auto_sizing_base_screen_height = 1080
   auto_sizing_base_gui_scale = 4
   sticky_anchor = false
   anchor_point = element
